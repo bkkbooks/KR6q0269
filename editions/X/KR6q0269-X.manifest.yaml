@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6q0269/X/v1
+canonical_location: https://kanripo.org/bkk/KR6q0269/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 百丈懷海禪師廣錄（四家語錄卷三）
+  identifiers:
+    krp: KR6q0269
+    cbeta: X69n1323
+    cbeta_old_id: X69n1323
+    authorityid: CA0000158
+    json_key: X1323
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X69/X69n1323.xml
+    old_id: X69n1323
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0269_000-X.yaml, hash: 'sha256:9b420a462dcb186643a2d1fa18291cd3ebda01a6ec178d8dd5a7153de60f27e8'}
+  - {seq: 1, filename: KR6q0269_001-X.yaml, hash: 'sha256:0e34d04709d807beeb9ae06e0c5c38665aca525511adfe49db63a7739591eced'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6q0269_000-X.markers.yaml, hash: 'sha256:77c80514710a9f91f4ccb0618a874dd5d26b8363f862241132b439bf0f7df465'}
+  - {seq: 1, role: markers, filename: assets/KR6q0269_001-X.markers.yaml, hash: 'sha256:add0b8b368e7d51a7b7da42b5b975fe893d6cb3f42d83d7f28f771c3c685eb50'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6q0269_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 1131
+  label: 百丈廣錄卷三
+  type: juan
+  level: 1
+hash: sha256:111134211baa1d1a223e9a32f3114bd15e7299d99c8d8d86e86ac05849a8e725

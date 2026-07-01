@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6q0269/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 百丈懷海禪師廣錄（四家語錄卷三）
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X69/X69n1323.xml
+    old_id: X69n1323
+hash: sha256:9b420a462dcb186643a2d1fa18291cd3ebda01a6ec178d8dd5a7153de60f27e8
