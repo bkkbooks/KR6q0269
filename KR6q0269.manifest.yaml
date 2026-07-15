@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6q0269/v1
 canonical_location: https://kanripo.org/bkk/KR6q0269/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 百丈懷海禪師廣錄（四家語錄卷三）
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6q0269_000.yaml, hash: 'sha256:9b420a462dcb186643a2d1fa18291cd3ebda01a6ec178d8dd5a7153de60f27e8'}
-  - {seq: 1, filename: KR6q0269_001.yaml, hash: 'sha256:0e34d04709d807beeb9ae06e0c5c38665aca525511adfe49db63a7739591eced'}
+  - {seq: 1, filename: KR6q0269_001.yaml, hash: 'sha256:6c9dc2972dd332ed869334fbfb0a3a159296782e31d28afa71873df9f3efeb30'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6q0269_000.markers.yaml, hash: 'sha256:cd9a9c95d76a62cc4ad8c553edc42d308ceb61e89307d382fc457651c7dd8295'}
-  - {seq: 1, role: markers, filename: assets/KR6q0269_001.markers.yaml, hash: 'sha256:33bbf062284e789366e27dfb35faa9e73350ceb1856f904759365c3b6417b6bc'}
+  - {seq: 1, role: markers, filename: assets/KR6q0269_001.markers.yaml, hash: 'sha256:e3d784fb9ab92d4f26aef47af2239d1edf45b4e2e722d16d63d8728b1ac4ab08'}
 table_of_contents:
 - ref:
     seq: 1
@@ -37,4 +37,7 @@ table_of_contents:
   label: 百丈廣錄卷三
   type: juan
   level: 1
-hash: sha256:fdc9ffa46e0e6dd5650acc5f8adb6862d76b78b46be0208ad021cda848e5de2c
+hash: sha256:12f8aae2d30f02df02461c0ccc493099952b257228a96b400a9eca39b6072a1e
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
